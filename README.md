@@ -21,7 +21,7 @@
 | | |
 | --- | ---: |
 | Countries with resources | 27 |
-| Resources | 138 |
+| Resources | 139 |
 | Categories | 12 |
 | Job roles | 5 |
 
@@ -37,22 +37,22 @@
 - **[France](https://awesome-expat.com/countries/fr/)** — 2 resources
 - **[Germany](https://awesome-expat.com/countries/de/)** — 34 resources
 - **[India](https://awesome-expat.com/countries/in/)** — 1 resource
-- **[Ireland](https://awesome-expat.com/countries/ie/)** — 2 resources
-- **[Italy](https://awesome-expat.com/countries/it/)** — 4 resources
-- **[Japan](https://awesome-expat.com/countries/jp/)** — 1 resource
+- **[Ireland](https://awesome-expat.com/countries/ie/)** — 3 resources
+- **[Italy](https://awesome-expat.com/countries/it/)** — 5 resources
+- **[Japan](https://awesome-expat.com/countries/jp/)** — 2 resources
 - **[Malta](https://awesome-expat.com/countries/mt/)** — 1 resource
 - **[Morocco](https://awesome-expat.com/countries/ma/)** — 1 resource
 - **[Netherlands](https://awesome-expat.com/countries/nl/)** — 2 resources
 - **[Norway](https://awesome-expat.com/countries/no/)** — 3 resources
 - **[Poland](https://awesome-expat.com/countries/pl/)** — 3 resources
-- **[Portugal](https://awesome-expat.com/countries/pt/)** — 4 resources
+- **[Portugal](https://awesome-expat.com/countries/pt/)** — 5 resources
 - **[Serbia](https://awesome-expat.com/countries/rs/)** — 1 resource
 - **[South Korea](https://awesome-expat.com/countries/kr/)** — 2 resources
-- **[Spain](https://awesome-expat.com/countries/es/)** — 10 resources
+- **[Spain](https://awesome-expat.com/countries/es/)** — 11 resources
 - **[Sweden](https://awesome-expat.com/countries/se/)** — 4 resources
 - **[Switzerland](https://awesome-expat.com/countries/ch/)** — 3 resources
-- **[United Kingdom](https://awesome-expat.com/countries/gb/)** — 11 resources
-- **[United States](https://awesome-expat.com/countries/us/)** — 11 resources
+- **[United Kingdom](https://awesome-expat.com/countries/gb/)** — 12 resources
+- **[United States](https://awesome-expat.com/countries/us/)** — 12 resources
 - **[Global](https://awesome-expat.com/global/)** — 48 resources that apply anywhere
 
 Every country on the site: https://awesome-expat.com/countries/. Directory of the content files, with link counts:
@@ -69,7 +69,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 23 |
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 11 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
-| [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 0 |
+| [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 1 |
 | [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 17 |
 | [Interviewing](https://awesome-expat.com/categories/interviewing/) | `interviewing` | 4 |
 | [Community & Groups](https://awesome-expat.com/categories/community/) | `community` | 24 |

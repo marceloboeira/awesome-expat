@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Spain.
 
-10 resources across 3 categories.
+11 resources across 4 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/es/)
 
@@ -40,3 +40,8 @@ Practical links for people moving to or living in Spain.
   Free guide to Spanish immigration paperwork in English, Spanish and Ukrainian: NIE and TIE, Cl@ve, cita previa, official EX forms, plus a CCSE citizenship practice test. — `spain` `paperwork`
 - [TIE Hoy](https://tiehoy.com/lote/check)  
   Free TIE/NIE card pickup check: pick one of 157 offices, enter the lote from your fingerprint receipt, see the office's current lote and an estimated pickup date where data exists. Not official. — `spain` `paperwork`
+
+### Citizenship
+
+- [Certidão Apostilada](https://certidaoapostilada.com)  
+  Orders Brazilian civil records in full (inteiro teor) and the Federal Police criminal record with the Hague apostille for Brazilians abroad: €79 as PDF with e-apostille, €129 with the paper original. — `brazil` `paperwork` `portuguese`
