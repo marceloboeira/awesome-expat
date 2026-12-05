@@ -27,7 +27,7 @@
 
 ## Browse by country
 
-- **[Australia](https://awesome-expat.com/countries/au/)** — 2 resources
+- **[Australia](https://awesome-expat.com/countries/au/)** — 3 resources
 - **[Canada](https://awesome-expat.com/countries/ca/)** — 5 resources
 - **[Chile](https://awesome-expat.com/countries/cl/)** — 1 resource
 - **[China](https://awesome-expat.com/countries/cn/)** — 1 resource
@@ -67,7 +67,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 2 |
 | [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 3 |
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 23 |
-| [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 11 |
+| [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 12 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 1 |
 | [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 17 |
