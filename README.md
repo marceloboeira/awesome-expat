@@ -64,7 +64,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | --- | --- | ---: |
 | [Housing](https://awesome-expat.com/categories/housing/) | `housing` | 20 |
 | [Jobs & Work](https://awesome-expat.com/categories/jobs/) | `jobs` | 26 |
-| [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 2 |
+| [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 3 |
 | [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 3 |
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 23 |
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 12 |

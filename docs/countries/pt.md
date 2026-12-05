@@ -24,6 +24,11 @@ Practical links for people moving to or living in Portugal.
 - [thatmlopsguy/remote-pt](https://github.com/thatmlopsguy/remote-pt)  
   Companies offering full-time remote jobs with Portuguese contracts. — `free`
 
+### Taxes
+
+- [Taxovate Portugal Tax Calculators](https://taxovate.pt/calculators)  
+  Free 2026 interactive Portuguese tax and salary calculators (IRS, net pay, Recibos Verdes, Social Security, IMT, IMI, and capital gains) in 5 languages, no sign-up required. — `free` `portugal` `calculators` `irs`
+
 ### Visas & Residency
 
 - [Portugal D7 & D8 Visa Income Calculator](https://dayinportugal.com/portugal-visa-income-calculator.html)  
