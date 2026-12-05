@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Portugal.
 
-4 resources across 3 categories.
+5 resources across 4 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/pt/)
 
@@ -28,3 +28,8 @@ Practical links for people moving to or living in Portugal.
 
 - [Portugal D7 & D8 Visa Income Calculator](https://dayinportugal.com/portugal-visa-income-calculator.html)  
   Turns the 2026 minimum wage into the income needed for a D7 or D8 by household size, with the formula shown. General information only: consulates may ask for more. — `free`
+
+### Citizenship
+
+- [Certidão Apostilada](https://certidaoapostilada.com)  
+  Orders Brazilian civil records in full (inteiro teor) and the Federal Police criminal record with the Hague apostille for Brazilians abroad: €79 as PDF with e-apostille, €129 with the paper original. — `brazil` `paperwork` `portuguese`

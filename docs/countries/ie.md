@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Ireland.
 
-2 resources across 2 categories.
+3 resources across 3 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/ie/)
 
@@ -16,6 +16,11 @@ Practical links for people moving to or living in Ireland.
 
 - [EuroJobs.ai](https://eurojobs.ai)  
   IT jobs across Europe read hourly from employers' own job boards, with visa, relocation and English-speaking filters. IT roles only; applying needs a free account. — `europe` `aggregator` `visa-sponsorship` `remote` `free`
+
+### Citizenship
+
+- [Certidão Apostilada](https://certidaoapostilada.com)  
+  Orders Brazilian civil records in full (inteiro teor) and the Federal Police criminal record with the Hague apostille for Brazilians abroad: €79 as PDF with e-apostille, €129 with the paper original. — `brazil` `paperwork` `portuguese`
 
 ### Moving
 

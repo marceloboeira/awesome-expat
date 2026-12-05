@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United States.
 
-11 resources across 5 categories.
+12 resources across 6 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/us/)
 
@@ -35,6 +35,11 @@ Practical links for people moving to or living in United States.
 
 - [YiminShuju Visa Bulletin Tracker](https://yiminshuju.com/en/visa-bulletin)  
   US Visa Bulletin cutoff dates for India, China and rest of world since 2023, both charts side by side with monthly moves. Shows past pace only, no wait-time forecast. — `free` `green-card`
+
+### Citizenship
+
+- [Certidão Apostilada](https://certidaoapostilada.com)  
+  Orders Brazilian civil records in full (inteiro teor) and the Federal Police criminal record with the Hague apostille for Brazilians abroad: €79 as PDF with e-apostille, €129 with the paper original. — `brazil` `paperwork` `portuguese`
 
 ### Moving
 

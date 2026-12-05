@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Italy.
 
-4 resources across 4 categories.
+5 resources across 5 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/it/)
 
@@ -31,3 +31,8 @@ Practical links for people moving to or living in Italy.
 
 - [Actero](https://actero.ro) ⭐  
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
+
+### Citizenship
+
+- [Certidão Apostilada](https://certidaoapostilada.com)  
+  Orders Brazilian civil records in full (inteiro teor) and the Federal Police criminal record with the Hague apostille for Brazilians abroad: €79 as PDF with e-apostille, €129 with the paper original. — `brazil` `paperwork` `portuguese`
