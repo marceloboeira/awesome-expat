@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United Kingdom.
 
-11 resources across 5 categories.
+12 resources across 6 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/gb/)
 
@@ -28,6 +28,11 @@ Practical links for people moving to or living in United Kingdom.
 
 - [Actero](https://actero.ro) ⭐  
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
+
+### Citizenship
+
+- [Certidão Apostilada](https://certidaoapostilada.com)  
+  Orders Brazilian civil records in full (inteiro teor) and the Federal Police criminal record with the Hague apostille for Brazilians abroad: €79 as PDF with e-apostille, €129 with the paper original. — `brazil` `paperwork` `portuguese`
 
 ### Moving
 

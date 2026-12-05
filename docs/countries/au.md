@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Australia.
 
-2 resources across 2 categories.
+3 resources across 3 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/au/)
 
@@ -16,6 +16,11 @@ Practical links for people moving to or living in Australia.
 
 - [Paperpack](https://paperpack-7v7.pages.dev)  
   Working-holiday tax calculator for Australia, covering ATO rates, treaty comparisons and departing superannuation. Runs in the browser in 8 languages. — `australia` `tax`
+
+### Visas & Residency
+
+- [Wattle Translations](https://wattletranslations.com)  
+  NAATI-certified translations for Australian visa, citizenship, licence and skills-assessment applications, PDF in 2 business days, A$59 per one-page document. Not for NSW licence conversion. — `australia` `paperwork` `translation`
 
 ### Moving
 
