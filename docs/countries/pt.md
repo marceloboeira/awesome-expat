@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Portugal.
 
-4 resources across 3 categories.
+5 resources across 4 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/pt/)
 
@@ -23,6 +23,11 @@ Practical links for people moving to or living in Portugal.
   IT jobs across Europe read hourly from employers' own job boards, with visa, relocation and English-speaking filters. IT roles only; applying needs a free account. — `europe` `aggregator` `visa-sponsorship` `remote` `free`
 - [thatmlopsguy/remote-pt](https://github.com/thatmlopsguy/remote-pt)  
   Companies offering full-time remote jobs with Portuguese contracts. — `free`
+
+### Taxes
+
+- [Taxovate Portugal Tax Calculators](https://taxovate.pt/calculators)  
+  Free 2026 interactive Portuguese tax and salary calculators (IRS, net pay, Recibos Verdes, Social Security, IMT, IMI, and capital gains) in 5 languages, no sign-up required. — `free` `portugal` `calculators` `irs`
 
 ### Visas & Residency
 
