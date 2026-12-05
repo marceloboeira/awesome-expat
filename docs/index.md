@@ -19,7 +19,7 @@ Every country below has at least one resource. 152 countries are registered in t
 | [Denmark](https://awesome-expat.com/countries/dk/) | [`dk`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/dk) | 5 | 4 |
 | [Finland](https://awesome-expat.com/countries/fi/) | [`fi`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/fi) | 5 | 3 |
 | [France](https://awesome-expat.com/countries/fr/) | [`fr`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/fr) | 2 | 2 |
-| [Germany](https://awesome-expat.com/countries/de/) | [`de`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/de) | 34 | 8 |
+| [Germany](https://awesome-expat.com/countries/de/) | [`de`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/de) | 35 | 8 |
 | [India](https://awesome-expat.com/countries/in/) | [`in`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/in) | 1 | 1 |
 | [Ireland](https://awesome-expat.com/countries/ie/) | [`ie`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/ie) | 2 | 2 |
 | [Italy](https://awesome-expat.com/countries/it/) | [`it`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/it) | 4 | 4 |
