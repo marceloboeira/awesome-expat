@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Canada.
 
-5 resources across 3 categories.
+6 resources across 4 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/ca/)
 
@@ -18,6 +18,11 @@ Practical links for people moving to or living in Canada.
   Job board specialized in data and AI in North America. — `free`
 - [Freel](https://freel.ca)  
   Freelancer job board in Canada. — `free`
+
+### Visas & Residency
+
+- [Italian Police Certificate](https://italianpolicecertificate.com)  
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
 
 ### Permanent Residency
 

@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United States.
 
-12 resources across 6 categories.
+13 resources across 6 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/us/)
 
@@ -30,6 +30,8 @@ Practical links for people moving to or living in United States.
 
 - [ImmigrationHelp](https://immigrationhelp.fyi)  
   DOJ-authorized immigration legal providers in 14 US states: recognized organizations, accredited representatives and pro bono services. Deliberately excludes notarios and unlicensed consultants. — `free`
+- [Italian Police Certificate](https://italianpolicecertificate.com)  
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
 
 ### Permanent Residency
 
@@ -49,6 +51,8 @@ Practical links for people moving to or living in United States.
   Student loan payments subtracted from state income taxes for qualifying graduates. — `free`
 - [Remote Shoals](https://remoteshoals.com)  
   Cash incentive to work remotely from the Shoals. — `free`
+- [Stateside Apostille](https://statesideapostille.com)  
+  Apostilles US documents (birth, marriage, diplomas, FBI checks, court papers, all 50 states and D.C.) for visas and residency abroad, mail-in from anywhere. From USD 149 all-in. — `paperwork`
 - [Tulsa Remote](https://tulsaremote.com)  
   Cash incentive to work remotely from Tulsa. — `free`
 - [Vermont Remote Worker Grant Program](https://thinkvermont.com/relocate)  

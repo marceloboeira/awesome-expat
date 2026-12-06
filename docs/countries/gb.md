@@ -30,6 +30,8 @@ Practical links for people moving to or living in United Kingdom.
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
 - [Clear for Spain](https://clearforspain.com)  
   UK ACRO police certificate with FCDO apostille and Spanish sworn translation for Spanish visas, residency and nationality, or Portugal D7. GBP 349 all-in for the Spain bundle. — `spain` `paperwork` `translation`
+- [Italian Police Certificate](https://italianpolicecertificate.com)  
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
 
 ### Citizenship
 
