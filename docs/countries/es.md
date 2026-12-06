@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Spain.
 
-12 resources across 4 categories.
+13 resources across 4 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/es/)
 

@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Italy.
 
-6 resources across 5 categories.
+7 resources across 5 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/it/)
 

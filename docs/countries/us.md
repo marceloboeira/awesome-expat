@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United States.
 
-13 resources across 6 categories.
+14 resources across 6 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/us/)
 
