@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Portugal.
 
-6 resources across 5 categories.
+7 resources across 5 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/pt/)
 
@@ -31,6 +31,8 @@ Practical links for people moving to or living in Portugal.
 
 ### Visas & Residency
 
+- [Clear for Spain](https://clearforspain.com)  
+  UK ACRO police certificate with FCDO apostille and Spanish sworn translation for Spanish visas, residency and nationality, or Portugal D7. GBP 349 all-in for the Spain bundle. — `spain` `paperwork` `translation`
 - [Portugal D7 & D8 Visa Income Calculator](https://dayinportugal.com/portugal-visa-income-calculator.html)  
   Turns the 2026 minimum wage into the income needed for a D7 or D8 by household size, with the formula shown. General information only: consulates may ask for more. — `free`
 

@@ -45,7 +45,7 @@
 - **[Netherlands](https://awesome-expat.com/countries/nl/)** — 2 resources
 - **[Norway](https://awesome-expat.com/countries/no/)** — 3 resources
 - **[Poland](https://awesome-expat.com/countries/pl/)** — 3 resources
-- **[Portugal](https://awesome-expat.com/countries/pt/)** — 6 resources
+- **[Portugal](https://awesome-expat.com/countries/pt/)** — 7 resources
 - **[Serbia](https://awesome-expat.com/countries/rs/)** — 1 resource
 - **[South Korea](https://awesome-expat.com/countries/kr/)** — 2 resources
 - **[Spain](https://awesome-expat.com/countries/es/)** — 12 resources
