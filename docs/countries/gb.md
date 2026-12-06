@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United Kingdom.
 
-12 resources across 6 categories.
+13 resources across 6 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/gb/)
 
@@ -28,6 +28,8 @@ Practical links for people moving to or living in United Kingdom.
 
 - [Actero](https://actero.ro) ⭐  
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
+- [Italian Police Certificate](https://italianpolicecertificate.com)  
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
 
 ### Citizenship
 

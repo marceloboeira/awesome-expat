@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Italy.
 
-5 resources across 5 categories.
+6 resources across 5 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/it/)
 
@@ -31,6 +31,8 @@ Practical links for people moving to or living in Italy.
 
 - [Actero](https://actero.ro) ⭐  
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
+- [Italian Police Certificate](https://italianpolicecertificate.com)  
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
 
 ### Citizenship
 

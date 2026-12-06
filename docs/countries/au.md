@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Australia.
 
-3 resources across 3 categories.
+4 resources across 3 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/au/)
 
@@ -19,6 +19,8 @@ Practical links for people moving to or living in Australia.
 
 ### Visas & Residency
 
+- [Italian Police Certificate](https://italianpolicecertificate.com)  
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
 - [Wattle Translations](https://wattletranslations.com)  
   NAATI-certified translations for Australian visa, citizenship, licence and skills-assessment applications, PDF in 2 business days, A$59 per one-page document. Not for NSW licence conversion. — `australia` `paperwork` `translation`
 
