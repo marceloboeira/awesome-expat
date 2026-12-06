@@ -29,14 +29,14 @@ Every country below has at least one resource. 152 countries are registered in t
 | [Netherlands](https://awesome-expat.com/countries/nl/) | [`nl`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/nl) | 2 | 2 |
 | [Norway](https://awesome-expat.com/countries/no/) | [`no`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/no) | 3 | 3 |
 | [Poland](https://awesome-expat.com/countries/pl/) | [`pl`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/pl) | 3 | 1 |
-| [Portugal](https://awesome-expat.com/countries/pt/) | [`pt`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/pt) | 5 | 4 |
+| [Portugal](https://awesome-expat.com/countries/pt/) | [`pt`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/pt) | 6 | 5 |
 | [Serbia](https://awesome-expat.com/countries/rs/) | [`rs`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/rs) | 1 | 1 |
 | [South Korea](https://awesome-expat.com/countries/kr/) | [`kr`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/kr) | 2 | 2 |
 | [Spain](https://awesome-expat.com/countries/es/) | [`es`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/es) | 11 | 4 |
 | [Sweden](https://awesome-expat.com/countries/se/) | [`se`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/se) | 4 | 4 |
 | [Switzerland](https://awesome-expat.com/countries/ch/) | [`ch`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/ch) | 3 | 2 |
 | [United Kingdom](https://awesome-expat.com/countries/gb/) | [`gb`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/gb) | 12 | 6 |
-| [United States](https://awesome-expat.com/countries/us/) | [`us`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/us) | 12 | 6 |
+| [United States](https://awesome-expat.com/countries/us/) | [`us`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/us) | 13 | 6 |
 | [Global](https://awesome-expat.com/global/) | [`global`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/global) | 48 | 8 |
 
 Browse the live site: https://awesome-expat.com/countries/
