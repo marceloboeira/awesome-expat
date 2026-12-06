@@ -70,7 +70,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 13 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 1 |
-| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 18 |
+| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 19 |
 | [Interviewing](https://awesome-expat.com/categories/interviewing/) | `interviewing` | 4 |
 | [Community & Groups](https://awesome-expat.com/categories/community/) | `community` | 24 |
 | [Learning & Language](https://awesome-expat.com/categories/education/) | `education` | 6 |

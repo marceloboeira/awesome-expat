@@ -51,6 +51,8 @@ Practical links for people moving to or living in United States.
   Student loan payments subtracted from state income taxes for qualifying graduates. — `free`
 - [Remote Shoals](https://remoteshoals.com)  
   Cash incentive to work remotely from the Shoals. — `free`
+- [Stateside Apostille](https://statesideapostille.com)  
+  Apostilles US documents (birth, marriage, diplomas, FBI checks, court papers, all 50 states and D.C.) for visas and residency abroad, mail-in from anywhere. From USD 149 all-in. — `paperwork`
 - [Tulsa Remote](https://tulsaremote.com)  
   Cash incentive to work remotely from Tulsa. — `free`
 - [Vermont Remote Worker Grant Program](https://thinkvermont.com/relocate)  
