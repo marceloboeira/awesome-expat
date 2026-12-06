@@ -30,6 +30,8 @@ Practical links for people moving to or living in United States.
 
 - [ImmigrationHelp](https://immigrationhelp.fyi)  
   DOJ-authorized immigration legal providers in 14 US states: recognized organizations, accredited representatives and pro bono services. Deliberately excludes notarios and unlicensed consultants. — `free`
+- [Italian Police Certificate](https://italianpolicecertificate.com)  
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
 
 ### Permanent Residency
 
