@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Spain.
 
-11 resources across 4 categories.
+12 resources across 4 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/es/)
 
@@ -34,6 +34,8 @@ Practical links for people moving to or living in Spain.
 
 - [Actero](https://actero.ro) ⭐  
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
+- [Clear for Spain](https://clearforspain.com)  
+  UK ACRO police certificate with FCDO apostille and Spanish sworn translation for Spanish visas, residency and nationality, or Portugal D7. GBP 349 all-in for the Spain bundle. — `spain` `paperwork` `translation`
 - [ES Extranjería](https://esextranjeria.es/en)  
   English guides to Spanish visas and residence permits — digital nomad, non-lucrative, student, Beckham law — written against the BOE. — `spain` `spanish`
 - [Guía Extranjeros](https://guiaextranjeros.es/en)  

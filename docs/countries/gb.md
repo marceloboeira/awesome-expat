@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United Kingdom.
 
-12 resources across 6 categories.
+13 resources across 6 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/gb/)
 
@@ -28,6 +28,8 @@ Practical links for people moving to or living in United Kingdom.
 
 - [Actero](https://actero.ro) ⭐  
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
+- [Clear for Spain](https://clearforspain.com)  
+  UK ACRO police certificate with FCDO apostille and Spanish sworn translation for Spanish visas, residency and nationality, or Portugal D7. GBP 349 all-in for the Spain bundle. — `spain` `paperwork` `translation`
 
 ### Citizenship
 
