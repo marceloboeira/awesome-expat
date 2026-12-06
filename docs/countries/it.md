@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Italy.
 
-5 resources across 5 categories.
+6 resources across 5 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/it/)
 
@@ -24,6 +24,8 @@ Practical links for people moving to or living in Italy.
 
 ### Taxes
 
+- [Successione in Ordine](https://successioneinordine.com)  
+  Italian inheritance declaration and land-registry transfers filed remotely by an authorised intermediary: €329 all-in for heirs abroad, state taxes extra, help in English, German, Spanish, Portuguese. — `italy` `paperwork` `taxes`
 - [TaxCompass](https://taxcompass.it)  
   AI tax assistant for foreigners opening a business in Italy: forfettario regime, partita IVA, INPS and ATECO codes. — `italy` `freelance`
 

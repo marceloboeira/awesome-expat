@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Portugal.
 
-5 resources across 4 categories.
+6 resources across 5 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/pt/)
 
