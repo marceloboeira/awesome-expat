@@ -20,8 +20,8 @@
 
 | | |
 | --- | ---: |
-| Countries with resources | 27 |
-| Resources | 146 |
+| Countries with resources | 28 |
+| Resources | 147 |
 | Categories | 12 |
 | Job roles | 5 |
 
@@ -36,6 +36,7 @@
 - **[Finland](https://awesome-expat.com/countries/fi/)** — 5 resources
 - **[France](https://awesome-expat.com/countries/fr/)** — 2 resources
 - **[Germany](https://awesome-expat.com/countries/de/)** — 35 resources
+- **[Hong Kong SAR China](https://awesome-expat.com/countries/hk/)** — 1 resource
 - **[India](https://awesome-expat.com/countries/in/)** — 1 resource
 - **[Ireland](https://awesome-expat.com/countries/ie/)** — 3 resources
 - **[Italy](https://awesome-expat.com/countries/it/)** — 7 resources
@@ -66,7 +67,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Jobs & Work](https://awesome-expat.com/categories/jobs/) | `jobs` | 26 |
 | [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 4 |
 | [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 3 |
-| [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 23 |
+| [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 24 |
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 14 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 1 |
