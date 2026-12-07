@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United States.
 
-15 resources across 7 categories.
+16 resources across 7 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/us/)
 
@@ -56,6 +56,8 @@ Practical links for people moving to or living in United States.
   Student loan payments subtracted from state income taxes for qualifying graduates. — `free`
 - [Remote Shoals](https://remoteshoals.com)  
   Cash incentive to work remotely from the Shoals. — `free`
+- [Renter Rules](https://renterrules.com)  
+  Free checker for renting a car in the US with a debit card, under 25 or one-way: 12 rental brands' own policies by airport, with deposit holds and conditions quoted from each brand. — `car-rental` `driving` `arrival`
 - [Stateside Apostille](https://statesideapostille.com)  
   Apostilles US documents (birth, marriage, diplomas, FBI checks, court papers, all 50 states and D.C.) for visas and residency abroad, mail-in from anywhere. From USD 149 all-in. — `paperwork`
 - [Tulsa Remote](https://tulsaremote.com)  
