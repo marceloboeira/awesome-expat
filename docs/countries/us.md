@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United States.
 
-14 resources across 6 categories.
+15 resources across 7 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/us/)
 
@@ -16,6 +16,11 @@ Practical links for people moving to or living in United States.
 
 - [Common](https://common.com)  
   Coliving housing in New York. — `free`
+
+### Taxes
+
+- [Declara5472](https://declara5472.com/en)  
+  Form 5472 + pro forma 1120 for foreign owners of single-member US LLCs, by a PTIN preparer, in Spanish, Portuguese or English: US$149 all-in for tax year 2026, missed years US$199. — `llc` `irs` `non-residents` `paperwork` `taxes`
 
 ### Finances & Banking
 
