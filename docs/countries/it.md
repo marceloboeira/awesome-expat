@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Italy.
 
-7 resources across 5 categories.
+8 resources across 6 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/it/)
 
@@ -40,3 +40,8 @@ Practical links for people moving to or living in Italy.
 
 - [Certidão Apostilada](https://certidaoapostilada.com)  
   Orders Brazilian civil records in full (inteiro teor) and the Federal Police criminal record with the Hague apostille for Brazilians abroad: €79 as PDF with e-apostille, €129 with the paper original. — `brazil` `paperwork` `portuguese`
+
+### Moving
+
+- [Disdetta Lampo](https://disdettalampo.com)  
+  Cancel Italian subscriptions (Sky, TIM, Vodafone, WindTre, Fastweb, DAZN, Iliad...) when leaving or moving: letter ready online, sent by PEC with delivery receipt for EUR 7.90, or free PDF. — `italy` `paperwork` `utilities`
