@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in United States.
 
-14 resources across 6 categories.
+16 resources across 7 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/us/)
 
@@ -16,6 +16,11 @@ Practical links for people moving to or living in United States.
 
 - [Common](https://common.com)  
   Coliving housing in New York. — `free`
+
+### Taxes
+
+- [Declara5472](https://declara5472.com/en)  
+  Form 5472 + pro forma 1120 for foreign owners of single-member US LLCs, by a PTIN preparer, in Spanish, Portuguese or English: US$149 all-in for tax year 2026, missed years US$199. — `llc` `irs` `non-residents` `paperwork` `taxes`
 
 ### Finances & Banking
 
@@ -51,6 +56,8 @@ Practical links for people moving to or living in United States.
   Student loan payments subtracted from state income taxes for qualifying graduates. — `free`
 - [Remote Shoals](https://remoteshoals.com)  
   Cash incentive to work remotely from the Shoals. — `free`
+- [Renter Rules](https://renterrules.com)  
+  Free checker for renting a car in the US with a debit card, under 25 or one-way: 12 rental brands' own policies by airport, with deposit holds and conditions quoted from each brand. — `car-rental` `driving` `arrival`
 - [Stateside Apostille](https://statesideapostille.com)  
   Apostilles US documents (birth, marriage, diplomas, FBI checks, court papers, all 50 states and D.C.) for visas and residency abroad, mail-in from anywhere. From USD 149 all-in. — `paperwork`
 - [Tulsa Remote](https://tulsaremote.com)  

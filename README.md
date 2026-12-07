@@ -20,8 +20,8 @@
 
 | | |
 | --- | ---: |
-| Countries with resources | 27 |
-| Resources | 147 |
+| Countries with resources | 28 |
+| Resources | 150 |
 | Categories | 12 |
 | Job roles | 5 |
 
@@ -36,6 +36,7 @@
 - **[Finland](https://awesome-expat.com/countries/fi/)** — 5 resources
 - **[France](https://awesome-expat.com/countries/fr/)** — 2 resources
 - **[Germany](https://awesome-expat.com/countries/de/)** — 35 resources
+- **[Hong Kong SAR China](https://awesome-expat.com/countries/hk/)** — 1 resource
 - **[India](https://awesome-expat.com/countries/in/)** — 1 resource
 - **[Ireland](https://awesome-expat.com/countries/ie/)** — 3 resources
 - **[Italy](https://awesome-expat.com/countries/it/)** — 8 resources
@@ -52,7 +53,7 @@
 - **[Sweden](https://awesome-expat.com/countries/se/)** — 4 resources
 - **[Switzerland](https://awesome-expat.com/countries/ch/)** — 3 resources
 - **[United Kingdom](https://awesome-expat.com/countries/gb/)** — 14 resources
-- **[United States](https://awesome-expat.com/countries/us/)** — 14 resources
+- **[United States](https://awesome-expat.com/countries/us/)** — 16 resources
 - **[Global](https://awesome-expat.com/global/)** — 48 resources that apply anywhere
 
 Every country on the site: https://awesome-expat.com/countries/. Directory of the content files, with link counts:
@@ -64,13 +65,13 @@ Browse all categories: https://awesome-expat.com/categories/.
 | --- | --- | ---: |
 | [Housing](https://awesome-expat.com/categories/housing/) | `housing` | 20 |
 | [Jobs & Work](https://awesome-expat.com/categories/jobs/) | `jobs` | 26 |
-| [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 4 |
+| [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 5 |
 | [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 3 |
-| [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 23 |
+| [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 24 |
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 14 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 1 |
-| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 20 |
+| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 21 |
 | [Interviewing](https://awesome-expat.com/categories/interviewing/) | `interviewing` | 4 |
 | [Community & Groups](https://awesome-expat.com/categories/community/) | `community` | 24 |
 | [Learning & Language](https://awesome-expat.com/categories/education/) | `education` | 6 |
