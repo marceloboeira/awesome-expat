@@ -21,7 +21,7 @@
 | | |
 | --- | ---: |
 | Countries with resources | 27 |
-| Resources | 146 |
+| Resources | 147 |
 | Categories | 12 |
 | Job roles | 5 |
 
@@ -38,7 +38,7 @@
 - **[Germany](https://awesome-expat.com/countries/de/)** — 35 resources
 - **[India](https://awesome-expat.com/countries/in/)** — 1 resource
 - **[Ireland](https://awesome-expat.com/countries/ie/)** — 3 resources
-- **[Italy](https://awesome-expat.com/countries/it/)** — 7 resources
+- **[Italy](https://awesome-expat.com/countries/it/)** — 8 resources
 - **[Japan](https://awesome-expat.com/countries/jp/)** — 2 resources
 - **[Malta](https://awesome-expat.com/countries/mt/)** — 1 resource
 - **[Morocco](https://awesome-expat.com/countries/ma/)** — 1 resource
@@ -70,7 +70,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 14 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 1 |
-| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 19 |
+| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 20 |
 | [Interviewing](https://awesome-expat.com/categories/interviewing/) | `interviewing` | 4 |
 | [Community & Groups](https://awesome-expat.com/categories/community/) | `community` | 24 |
 | [Learning & Language](https://awesome-expat.com/categories/education/) | `education` | 6 |

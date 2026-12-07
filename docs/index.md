@@ -22,7 +22,7 @@ Every country below has at least one resource. 152 countries are registered in t
 | [Germany](https://awesome-expat.com/countries/de/) | [`de`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/de) | 35 | 8 |
 | [India](https://awesome-expat.com/countries/in/) | [`in`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/in) | 1 | 1 |
 | [Ireland](https://awesome-expat.com/countries/ie/) | [`ie`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/ie) | 3 | 3 |
-| [Italy](https://awesome-expat.com/countries/it/) | [`it`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/it) | 7 | 5 |
+| [Italy](https://awesome-expat.com/countries/it/) | [`it`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/it) | 8 | 6 |
 | [Japan](https://awesome-expat.com/countries/jp/) | [`jp`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/jp) | 2 | 2 |
 | [Malta](https://awesome-expat.com/countries/mt/) | [`mt`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/mt) | 1 | 1 |
 | [Morocco](https://awesome-expat.com/countries/ma/) | [`ma`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/ma) | 1 | 1 |
