@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-48 resources across 8 categories.
+49 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -62,6 +62,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
   Crowdsourced cost-of-living data for cities worldwide, covering rent, food, transport and crime. — `cost-of-living`
 - [ReloMap](https://relomap.app)  
   Cost-of-living comparisons for 208 cities, with a tax calculator and visa guides. — `cost-of-living`
+- [RetireStudio](https://retirestudio.app/fire-planner)  
+  Models early retirement across 78 countries with local tax wrappers, pre-65 healthcare bridges, state pensions, and Monte Carlo stress tests for expats comparing staying home vs. relocating abroad. — `retirement` `taxes`
 - [SwapGo.me](https://swapgo.me)  
   Free map of currency exchange offices in 100+ countries with addresses, hours and today's rates where offices publish them; anyone can post a listing to exchange cash, transfers or crypto. — `free` `currency-exchange` `cash` `crypto`
 - [Tax Residency Days](https://taxresidencydays.com)  
