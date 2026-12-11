@@ -14,11 +14,11 @@ page, because a general job board is useful to everyone.
 
 | Role | Slug | Links | Countries | Page generated |
 | --- | --- | ---: | ---: | --- |
-| [Data Scientist](https://awesome-expat.com/roles/data-scientist/) | [`data-scientist`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/data-scientist.yaml) | 149 | 24 | yes |
-| [DevOps / SRE](https://awesome-expat.com/roles/devops-sre/) | [`devops-sre`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/devops-sre.yaml) | 149 | 24 | yes |
-| [Product Designer](https://awesome-expat.com/roles/product-designer/) | [`product-designer`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/product-designer.yaml) | 146 | 24 | yes |
-| [Product Manager](https://awesome-expat.com/roles/product-manager/) | [`product-manager`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/product-manager.yaml) | 146 | 24 | yes |
-| [Software Engineer](https://awesome-expat.com/roles/software-engineer/) | [`software-engineer`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/software-engineer.yaml) | 150 | 24 | yes |
+| [Data Scientist](https://awesome-expat.com/roles/data-scientist/) | [`data-scientist`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/data-scientist.yaml) | 150 | 24 | yes |
+| [DevOps / SRE](https://awesome-expat.com/roles/devops-sre/) | [`devops-sre`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/devops-sre.yaml) | 150 | 24 | yes |
+| [Product Designer](https://awesome-expat.com/roles/product-designer/) | [`product-designer`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/product-designer.yaml) | 147 | 24 | yes |
+| [Product Manager](https://awesome-expat.com/roles/product-manager/) | [`product-manager`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/product-manager.yaml) | 147 | 24 | yes |
+| [Software Engineer](https://awesome-expat.com/roles/software-engineer/) | [`software-engineer`](https://github.com/marceloboeira/awesome-expat/tree/main/content/roles/software-engineer.yaml) | 151 | 24 | yes |
 
 A role page is only published once it has at least 3 links, to avoid thin
 duplicate pages competing with each other in search results. Unpublished roles are listed above with
