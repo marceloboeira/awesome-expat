@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-49 resources across 8 categories.
+50 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -100,6 +100,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
   Cheap flights, trains, hotels and car hire, with 24/7 support.
 - [Skyscanner](https://skyscanner.net)  
   Compare cheap flights, hotels and car hire across providers.
+- [Vefru eSIM Comparison](https://vefru.com/compare-esim-plans)  
+  eSIM comparison for any mix of countries, with 39K+ plans, independent reviews and real-world coverage data. — `free`
 
 ### Interviewing
 
