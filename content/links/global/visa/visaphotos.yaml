@@ -4,10 +4,8 @@ url: https://visaphotos.fly.dev
 country: global
 category: visa
 description: >-
-  Free checker for visa and passport photo compliance across 110+ countries. Verifies size in mm and pixels,
-  background color, head position, and file format against each country's official biometric specs before you
-  submit an application. Basic checks are free with no account required; useful for visa, residence permit,
-  and ARC applications where a rejected photo delays the whole process.
+  Free checker for visa and passport photo compliance across 110+ countries. Verifies size, background,
+  head position, and file format against each country's official biometric specs before you submit.
 added_at: 2026-12-14
 last_checked: null
 featured: false
