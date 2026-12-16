@@ -22,7 +22,7 @@ Practical links for people moving to or living in Canada.
 ### Visas & Residency
 
 - [Italian Police Certificate](https://italianpolicecertificate.com)  
-  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 179 all-in. — `italy` `paperwork`
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 199 all-in. — `italy` `paperwork`
 
 ### Permanent Residency
 
