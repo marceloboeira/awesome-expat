@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-50 resources across 8 categories.
+51 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -89,6 +89,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
   Visa-pathway matcher that ranks residence and work visa options across 10 countries with costs and processing times. — `digital-nomad`
 - [Visa Income Calculator](https://expatcove.com/visa-income-calculator)  
   See which 2026 residence and digital-nomad visas you qualify for by income, with an affordability index. — `digital-nomad`
+- [VisaPhotos](https://visaphotos.fly.dev)  
+  Free checker for visa and passport photo compliance across 110+ countries. Verifies size, background, head position, and file format against each country's official biometric specs before you submit. — `free`
 
 ### Moving
 
