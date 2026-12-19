@@ -14,7 +14,7 @@ Every country below has at least one resource. 152 countries are registered in t
 | [Australia](https://awesome-expat.com/countries/au/) | [`au`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/au) | 4 | 3 |
 | [Canada](https://awesome-expat.com/countries/ca/) | [`ca`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/ca) | 6 | 4 |
 | [Chile](https://awesome-expat.com/countries/cl/) | [`cl`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/cl) | 1 | 1 |
-| [China](https://awesome-expat.com/countries/cn/) | [`cn`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/cn) | 1 | 1 |
+| [China](https://awesome-expat.com/countries/cn/) | [`cn`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/cn) | 2 | 2 |
 | [Colombia](https://awesome-expat.com/countries/co/) | [`co`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/co) | 1 | 1 |
 | [Denmark](https://awesome-expat.com/countries/dk/) | [`dk`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/dk) | 5 | 4 |
 | [Finland](https://awesome-expat.com/countries/fi/) | [`fi`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/fi) | 5 | 3 |
