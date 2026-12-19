@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-51 resources across 8 categories.
+52 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -81,6 +81,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
 
 - [Daybound](https://daybound.9ek.ru)  
   Schengen 90/180 calculator and per-country stay-day tracker for managing visa-free day limits while abroad. — `schengen`
+- [Digital Nomad Visa Finder](https://nomadicwade.com/nomad-visas)  
+  Compare digital nomad and remote-work visas in 42 countries, filtered by region and income requirement. Shows minimum income, stay length, renewal, approximate fee and each official site. — `digital-nomad` `free`
 - [Official resources for researching a move abroad (FARO)](https://faro.place/en/guides/official-resources-for-researching-a-move-abroad)  
   AI-written guide (labeled as such) listing official immigration portals (EU, UK, Canada, NZ, US, Argentina, Mexico), ENIC-NARIC and IOM data. Few countries covered; no visa advice. — `free`
 - [Take Root Abroad](https://takerootabroad.com)  
