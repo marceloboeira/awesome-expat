@@ -1,0 +1,23 @@
+---
+title: Health Vietnam
+url: https://healthvietnam.com/en
+country: vn
+category: healthcare
+scopes:
+  - vn
+  - kh
+  - la
+  - mm
+  - th
+  - id
+description: "Multilingual Vietnam and SEA health guide covering conditions, Vietnam BHYT insurance, and browser-based clinical calculators. Informational only; not a substitute for local care."
+added_at: 2026-12-15
+last_checked: null
+contributors:
+  - pluginmd
+featured: false
+tags:
+  - free
+  - healthcare
+  - vietnam
+  - southeast-asia
