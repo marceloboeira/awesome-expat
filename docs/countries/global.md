@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-51 resources across 8 categories.
+52 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -100,6 +100,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
   Browser-only passport, visa and residence-permit photo tool covering 248 document formats. No upload, no signup, no watermark. — `documents` `free`
 - [Kiwi.com](https://kiwi.com/en)  
   Cheap flights, trains, hotels and car hire, with 24/7 support.
+- [Paketway](https://paketway.com/en)  
+  Compares published parcel prices from 40 sending countries, no account needed. Strongest within the EU; many routes elsewhere show only one carrier. You book on the carrier's site. — `free`
 - [Skyscanner](https://skyscanner.net)  
   Compare cheap flights, hotels and car hire across providers.
 - [Vefru eSIM Comparison](https://vefru.com/compare-esim-plans)  
