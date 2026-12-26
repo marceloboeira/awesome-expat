@@ -99,7 +99,7 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
 - [IDPhotoSnap](https://idphotosnap.com)  
   Browser-only passport, visa and residence-permit photo tool covering 248 document formats. No upload, no signup, no watermark. — `documents` `free`
 - [InternationalCall.co](https://internationalcall.co/call/from-abroad)  
-  Directory of 3,089 overseas phone numbers and local hours for banks, tax offices, embassies and airlines, plus browser calling without roaming. — `calling` `banking` `taxes`
+  The numbers banks, tax offices, embassies and airlines publish for callers abroad (3,000+), with their hours in your own time. Reading them is free; calling one from the browser is paid. — `calling` `banking` `taxes`
 - [Kiwi.com](https://kiwi.com/en)  
   Cheap flights, trains, hotels and car hire, with 24/7 support.
 - [Skyscanner](https://skyscanner.net)  
