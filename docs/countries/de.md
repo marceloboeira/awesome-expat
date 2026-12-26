@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Germany.
 
-35 resources across 8 categories.
+36 resources across 9 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/de/)
 
@@ -55,6 +55,11 @@ Practical links for people moving to or living in Germany.
 
 - [Actero](https://actero.ro) ⭐  
   Romanian-language guide for Romanians abroad handling paperwork at a Romanian consulate: passports, national ID, powers of attorney, and transcriptions. — `romanian`
+
+### Citizenship
+
+- [LiD Test: Leben in Deutschland](https://zhukovskyi.space/apps/lid-test)  
+  Unofficial iPhone and Android app with all 310 BAMF test questions for your state, in German with English translation. No ads, works offline; explanations beyond the first 30 are paid. — `german` `naturalization` `freemium`
 
 ### Moving
 

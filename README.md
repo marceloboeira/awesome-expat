@@ -36,7 +36,7 @@
 - **[Denmark](https://awesome-expat.com/countries/dk/)** — 5 resources
 - **[Finland](https://awesome-expat.com/countries/fi/)** — 5 resources
 - **[France](https://awesome-expat.com/countries/fr/)** — 2 resources
-- **[Germany](https://awesome-expat.com/countries/de/)** — 35 resources
+- **[Germany](https://awesome-expat.com/countries/de/)** — 36 resources
 - **[Hong Kong SAR China](https://awesome-expat.com/countries/hk/)** — 1 resource
 - **[India](https://awesome-expat.com/countries/in/)** — 1 resource
 - **[Indonesia](https://awesome-expat.com/countries/id/)** — 1 resource
@@ -76,7 +76,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 25 |
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 15 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
-| [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 1 |
+| [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 2 |
 | [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 22 |
 | [Interviewing](https://awesome-expat.com/categories/interviewing/) | `interviewing` | 4 |
 | [Community & Groups](https://awesome-expat.com/categories/community/) | `community` | 24 |
