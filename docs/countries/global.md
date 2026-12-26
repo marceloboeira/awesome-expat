@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-51 resources across 8 categories.
+52 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -98,6 +98,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
   Find cheap flights fast, explore destinations on a map, and set fare alerts.
 - [IDPhotoSnap](https://idphotosnap.com)  
   Browser-only passport, visa and residence-permit photo tool covering 248 document formats. No upload, no signup, no watermark. — `documents` `free`
+- [InternationalCall.co](https://internationalcall.co/call/from-abroad)  
+  Directory of 3,089 overseas phone numbers and local hours for banks, tax offices, embassies and airlines, plus browser calling without roaming. — `calling` `banking` `taxes`
 - [Kiwi.com](https://kiwi.com/en)  
   Cheap flights, trains, hotels and car hire, with 24/7 support.
 - [Skyscanner](https://skyscanner.net)  
