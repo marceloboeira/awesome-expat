@@ -54,7 +54,7 @@
 - **[Switzerland](https://awesome-expat.com/countries/ch/)** — 3 resources
 - **[United Kingdom](https://awesome-expat.com/countries/gb/)** — 14 resources
 - **[United States](https://awesome-expat.com/countries/us/)** — 16 resources
-- **[Global](https://awesome-expat.com/global/)** — 51 resources that apply anywhere
+- **[Global](https://awesome-expat.com/global/)** — 52 resources that apply anywhere
 
 Every country on the site: https://awesome-expat.com/countries/. Directory of the content files, with link counts:
 [docs/index.md](docs/index.md).
@@ -68,7 +68,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 5 |
 | [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 3 |
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 25 |
-| [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 15 |
+| [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 16 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 2 |
 | [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 22 |
