@@ -12,7 +12,7 @@ Every country below has at least one resource. 152 countries are registered in t
 | Country | Slug | Links | Categories |
 | --- | --- | ---: | ---: |
 | [Australia](https://awesome-expat.com/countries/au/) | [`au`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/au) | 4 | 3 |
-| [Cambodia](https://awesome-expat.com/countries/kh/) | [`kh`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/kh) | 1 | 1 |
+| [Cambodia](https://awesome-expat.com/countries/kh/) | [`kh`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/kh) | 2 | 1 |
 | [Canada](https://awesome-expat.com/countries/ca/) | [`ca`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/ca) | 6 | 4 |
 | [Chile](https://awesome-expat.com/countries/cl/) | [`cl`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/cl) | 1 | 1 |
 | [China](https://awesome-expat.com/countries/cn/) | [`cn`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/cn) | 1 | 1 |
@@ -40,10 +40,10 @@ Every country below has at least one resource. 152 countries are registered in t
 | [Spain](https://awesome-expat.com/countries/es/) | [`es`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/es) | 13 | 4 |
 | [Sweden](https://awesome-expat.com/countries/se/) | [`se`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/se) | 4 | 4 |
 | [Switzerland](https://awesome-expat.com/countries/ch/) | [`ch`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/ch) | 3 | 2 |
-| [Thailand](https://awesome-expat.com/countries/th/) | [`th`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/th) | 1 | 1 |
+| [Thailand](https://awesome-expat.com/countries/th/) | [`th`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/th) | 2 | 1 |
 | [United Kingdom](https://awesome-expat.com/countries/gb/) | [`gb`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/gb) | 14 | 6 |
 | [United States](https://awesome-expat.com/countries/us/) | [`us`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/us) | 16 | 7 |
-| [Vietnam](https://awesome-expat.com/countries/vn/) | [`vn`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/vn) | 1 | 1 |
+| [Vietnam](https://awesome-expat.com/countries/vn/) | [`vn`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/vn) | 2 | 1 |
 | [Global](https://awesome-expat.com/global/) | [`global`](https://github.com/marceloboeira/awesome-expat/tree/main/content/links/global) | 51 | 8 |
 
 Browse the live site: https://awesome-expat.com/countries/

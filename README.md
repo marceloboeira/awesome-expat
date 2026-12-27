@@ -21,14 +21,14 @@
 | | |
 | --- | ---: |
 | Countries with resources | 34 |
-| Resources | 154 |
+| Resources | 156 |
 | Categories | 12 |
 | Job roles | 5 |
 
 ## Browse by country
 
 - **[Australia](https://awesome-expat.com/countries/au/)** — 4 resources
-- **[Cambodia](https://awesome-expat.com/countries/kh/)** — 1 resource
+- **[Cambodia](https://awesome-expat.com/countries/kh/)** — 2 resources
 - **[Canada](https://awesome-expat.com/countries/ca/)** — 6 resources
 - **[Chile](https://awesome-expat.com/countries/cl/)** — 1 resource
 - **[China](https://awesome-expat.com/countries/cn/)** — 1 resource
@@ -56,10 +56,10 @@
 - **[Spain](https://awesome-expat.com/countries/es/)** — 13 resources
 - **[Sweden](https://awesome-expat.com/countries/se/)** — 4 resources
 - **[Switzerland](https://awesome-expat.com/countries/ch/)** — 3 resources
-- **[Thailand](https://awesome-expat.com/countries/th/)** — 1 resource
+- **[Thailand](https://awesome-expat.com/countries/th/)** — 2 resources
 - **[United Kingdom](https://awesome-expat.com/countries/gb/)** — 14 resources
 - **[United States](https://awesome-expat.com/countries/us/)** — 16 resources
-- **[Vietnam](https://awesome-expat.com/countries/vn/)** — 1 resource
+- **[Vietnam](https://awesome-expat.com/countries/vn/)** — 2 resources
 - **[Global](https://awesome-expat.com/global/)** — 51 resources that apply anywhere
 
 Every country on the site: https://awesome-expat.com/countries/. Directory of the content files, with link counts:
@@ -72,7 +72,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Housing](https://awesome-expat.com/categories/housing/) | `housing` | 20 |
 | [Jobs & Work](https://awesome-expat.com/categories/jobs/) | `jobs` | 26 |
 | [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 5 |
-| [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 4 |
+| [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 5 |
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 25 |
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 15 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
