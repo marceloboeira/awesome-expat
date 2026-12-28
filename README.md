@@ -21,7 +21,7 @@
 | | |
 | --- | ---: |
 | Countries with resources | 34 |
-| Resources | 154 |
+| Resources | 156 |
 | Categories | 12 |
 | Job roles | 5 |
 
@@ -31,7 +31,7 @@
 - **[Cambodia](https://awesome-expat.com/countries/kh/)** — 1 resource
 - **[Canada](https://awesome-expat.com/countries/ca/)** — 6 resources
 - **[Chile](https://awesome-expat.com/countries/cl/)** — 1 resource
-- **[China](https://awesome-expat.com/countries/cn/)** — 1 resource
+- **[China](https://awesome-expat.com/countries/cn/)** — 2 resources
 - **[Colombia](https://awesome-expat.com/countries/co/)** — 1 resource
 - **[Denmark](https://awesome-expat.com/countries/dk/)** — 5 resources
 - **[Finland](https://awesome-expat.com/countries/fi/)** — 5 resources
@@ -72,7 +72,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Housing](https://awesome-expat.com/categories/housing/) | `housing` | 20 |
 | [Jobs & Work](https://awesome-expat.com/categories/jobs/) | `jobs` | 26 |
 | [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 5 |
-| [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 4 |
+| [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 5 |
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 25 |
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 15 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |

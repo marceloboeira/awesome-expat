@@ -8,9 +8,14 @@
 
 Practical links for people moving to or living in China.
 
-1 resource across 1 category.
+2 resources across 2 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/cn/)
+
+### Health & Insurance
+
+- [MedJourney China: Medical Care in Guangzhou for Foreigners](https://medjourneychina.com/medical-care-guangzhou)  
+  Planning guide for foreign patients in Guangzhou covering appointment channels listed in the city's official guide, passport registration, language support and payment. — `china` `guangzhou` `healthcare`
 
 ### Finances & Banking
 
