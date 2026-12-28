@@ -21,7 +21,7 @@
 | | |
 | --- | ---: |
 | Countries with resources | 34 |
-| Resources | 158 |
+| Resources | 159 |
 | Categories | 12 |
 | Job roles | 5 |
 
@@ -60,7 +60,7 @@
 - **[United Kingdom](https://awesome-expat.com/countries/gb/)** — 14 resources
 - **[United States](https://awesome-expat.com/countries/us/)** — 16 resources
 - **[Vietnam](https://awesome-expat.com/countries/vn/)** — 1 resource
-- **[Global](https://awesome-expat.com/global/)** — 53 resources that apply anywhere
+- **[Global](https://awesome-expat.com/global/)** — 54 resources that apply anywhere
 
 Every country on the site: https://awesome-expat.com/countries/. Directory of the content files, with link counts:
 [docs/index.md](docs/index.md).
@@ -77,7 +77,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 16 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 2 |
-| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 23 |
+| [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 24 |
 | [Interviewing](https://awesome-expat.com/categories/interviewing/) | `interviewing` | 4 |
 | [Community & Groups](https://awesome-expat.com/categories/community/) | `community` | 24 |
 | [Learning & Language](https://awesome-expat.com/categories/education/) | `education` | 6 |

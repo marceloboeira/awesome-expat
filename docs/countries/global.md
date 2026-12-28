@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-53 resources across 8 categories.
+54 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -104,6 +104,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
   The numbers banks, tax offices, embassies and airlines publish for callers abroad (3,000+), with their hours in your own time. Reading them is free; calling one from the browser is paid. — `calling` `banking` `taxes`
 - [Kiwi.com](https://kiwi.com/en)  
   Cheap flights, trains, hotels and car hire, with 24/7 support.
+- [Paketway](https://paketway.com/en)  
+  Compares published parcel prices from 40 sending countries, no account needed. Strongest within the EU; many routes elsewhere show only one carrier. You book on the carrier's site. — `free`
 - [Skyscanner](https://skyscanner.net)  
   Compare cheap flights, hotels and car hire across providers.
 - [Vefru eSIM Comparison](https://vefru.com/compare-esim-plans)  
