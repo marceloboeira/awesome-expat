@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-54 resources across 8 categories.
+55 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -85,6 +85,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
   Compare digital nomad and remote-work visas in 42 countries, filtered by region and income requirement. Shows minimum income, stay length, renewal, approximate fee and each official site. — `digital-nomad` `free`
 - [Official resources for researching a move abroad (FARO)](https://faro.place/en/guides/official-resources-for-researching-a-move-abroad)  
   AI-written guide (labeled as such) listing official immigration portals (EU, UK, Canada, NZ, US, Argentina, Mexico), ENIC-NARIC and IOM data. Few countries covered; no visa advice. — `free`
+- [Passport Visa Photo Studio](https://passportvisaphotostudio.com)  
+  Free file checkers for DS-160, India e-Visa, China COVA and UK passport photos, plus photo size rules for 20 countries or regions with official sources. The photo maker charges $2.99 per download. — `paperwork`
 - [Take Root Abroad](https://takerootabroad.com)  
   Move-abroad planner for US citizens: country-fit quiz, visa routes for remote workers and retirees, and the US tax picture. — `digital-nomad`
 - [Transita](https://transita.app)  
