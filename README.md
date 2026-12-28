@@ -21,7 +21,7 @@
 | | |
 | --- | ---: |
 | Countries with resources | 34 |
-| Resources | 162 |
+| Resources | 163 |
 | Categories | 12 |
 | Job roles | 5 |
 
@@ -53,7 +53,7 @@
 - **[Portugal](https://awesome-expat.com/countries/pt/)** — 7 resources
 - **[Serbia](https://awesome-expat.com/countries/rs/)** — 1 resource
 - **[South Korea](https://awesome-expat.com/countries/kr/)** — 2 resources
-- **[Spain](https://awesome-expat.com/countries/es/)** — 13 resources
+- **[Spain](https://awesome-expat.com/countries/es/)** — 14 resources
 - **[Sweden](https://awesome-expat.com/countries/se/)** — 4 resources
 - **[Switzerland](https://awesome-expat.com/countries/ch/)** — 3 resources
 - **[Thailand](https://awesome-expat.com/countries/th/)** — 2 resources
@@ -74,7 +74,7 @@ Browse all categories: https://awesome-expat.com/categories/.
 | [Taxes](https://awesome-expat.com/categories/taxes/) | `taxes` | 5 |
 | [Health & Insurance](https://awesome-expat.com/categories/healthcare/) | `healthcare` | 6 |
 | [Finances & Banking](https://awesome-expat.com/categories/finances/) | `finances` | 25 |
-| [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 18 |
+| [Visas & Residency](https://awesome-expat.com/categories/visa/) | `visa` | 19 |
 | [Permanent Residency](https://awesome-expat.com/categories/permanent-residency/) | `permanent-residency` | 2 |
 | [Citizenship](https://awesome-expat.com/categories/citizenship/) | `citizenship` | 2 |
 | [Moving](https://awesome-expat.com/categories/moving/) | `moving` | 24 |
