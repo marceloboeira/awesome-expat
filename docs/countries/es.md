@@ -41,7 +41,7 @@ Practical links for people moving to or living in Spain.
 - [Guía Extranjeros](https://guiaextranjeros.es/en)  
   Free guide to Spanish immigration paperwork in English, Spanish and Ukrainian: NIE and TIE, Cl@ve, cita previa, official EX forms, plus a CCSE citizenship practice test. — `spain` `paperwork`
 - [Italian Police Certificate](https://italianpolicecertificate.com)  
-  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 199 all-in. — `italy` `paperwork`
+  Gets the Italian criminal record and pending-charges certificates from the Rome Procura for visas abroad (Canada, US, UK, Australia, EU), apostille when needed. From EUR 279 all-in. — `italy` `paperwork`
 - [Portal Extranjería – Lotes NIE/TIE today](https://portalextranjeria.com/en-lotes-nie)  
   Shows the lote each Spanish police station is handing out, to compare with your fingerprint receipt before collecting your TIE. In 5 languages, free, no sign-up. — `spain` `paperwork`
 - [TIE Hoy](https://tiehoy.com/lote/check)  
