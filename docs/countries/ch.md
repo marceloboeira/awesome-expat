@@ -8,12 +8,14 @@
 
 Practical links for people moving to or living in Switzerland.
 
-3 resources across 2 categories.
+4 resources across 2 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/ch/)
 
 ### Jobs & Work
 
+- [ApplyLoop English-Speaking Jobs Abroad](https://applyloop.app/english-jobs)  
+  Jobs posted in English that ask for no other language, by country and city, read daily from employers' own job boards. Free, no account. Mostly office and tech roles, little manual work. — `free` `aggregator` `english` `no-signup`
 - [EuroJobs.ai](https://eurojobs.ai)  
   IT jobs across Europe read hourly from employers' own job boards, with visa, relocation and English-speaking filters. IT roles only; applying needs a free account. — `europe` `aggregator` `visa-sponsorship` `remote` `free`
 - [SwissDev Jobs](https://swissdevjobs.ch)  

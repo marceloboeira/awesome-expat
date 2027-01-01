@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Germany.
 
-36 resources across 9 categories.
+37 resources across 9 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/de/)
 
@@ -19,6 +19,8 @@ Practical links for people moving to or living in Germany.
 
 ### Jobs & Work
 
+- [ApplyLoop English-Speaking Jobs Abroad](https://applyloop.app/english-jobs)  
+  Jobs posted in English that ask for no other language, by country and city, read daily from employers' own job boards. Free, no account. Mostly office and tech roles, little manual work. — `free` `aggregator` `english` `no-signup`
 - [Awesome Jobs in Germany](https://github.com/germanitjobs/awesome-jobs-in-germany)  
   Curated list of job boards and hiring resources for finding work in Germany. — `germany` `jobs`
 - [Berlin Startup Jobs](https://berlinstartupjobs.com)  

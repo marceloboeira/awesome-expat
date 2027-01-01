@@ -8,12 +8,14 @@
 
 Practical links for people moving to or living in South Korea.
 
-2 resources across 2 categories.
+3 resources across 2 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/kr/)
 
 ### Jobs & Work
 
+- [ApplyLoop English-Speaking Jobs Abroad](https://applyloop.app/english-jobs)  
+  Jobs posted in English that ask for no other language, by country and city, read daily from employers' own job boards. Free, no account. Mostly office and tech roles, little manual work. — `free` `aggregator` `english` `no-signup`
 - [Seoulstart Jobs](https://seoulstart.com/jobs)  
   Jobs in Korea hiring foreign residents, filterable by English, Korean or bilingual posting language. — `korea`
 

@@ -8,7 +8,7 @@
 
 Resources that apply wherever you land — money, flights, accommodation, and job boards.
 
-56 resources across 8 categories.
+57 resources across 8 categories.
 
 [Browse on the site](https://awesome-expat.com/global/)
 
@@ -29,6 +29,8 @@ Resources that apply wherever you land — money, flights, accommodation, and jo
 
 ### Jobs & Work
 
+- [ApplyLoop English-Speaking Jobs Abroad](https://applyloop.app/english-jobs)  
+  Jobs posted in English that ask for no other language, by country and city, read daily from employers' own job boards. Free, no account. Mostly office and tech roles, little manual work. — `free` `aggregator` `english` `no-signup`
 - [EuroJobs.ai](https://eurojobs.ai)  
   IT jobs across Europe read hourly from employers' own job boards, with visa, relocation and English-speaking filters. IT roles only; applying needs a free account. — `europe` `aggregator` `visa-sponsorship` `remote` `free`
 - [hiring.lat](https://hiring.lat)  
