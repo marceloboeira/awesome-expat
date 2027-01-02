@@ -8,7 +8,7 @@
 
 Practical links for people moving to or living in Finland.
 
-5 resources across 3 categories.
+6 resources across 3 categories.
 
 [Browse on the site](https://awesome-expat.com/countries/fi/)
 
@@ -19,6 +19,8 @@ Practical links for people moving to or living in Finland.
 
 ### Jobs & Work
 
+- [ApplyLoop English-Speaking Jobs Abroad](https://applyloop.app/english-jobs)  
+  Jobs posted in English that ask for no other language, by country and city, read daily from employers' own job boards. Free, no account. Mostly office and tech roles, little manual work. — `free` `aggregator` `english` `no-signup`
 - [EuroJobs.ai](https://eurojobs.ai)  
   IT jobs across Europe read hourly from employers' own job boards, with visa, relocation and English-speaking filters. IT roles only; applying needs a free account. — `europe` `aggregator` `visa-sponsorship` `remote` `free`
 - [JobCrawls](https://jobcrawls.com/en)  
